@@ -1,0 +1,1178 @@
+{
+  "users": [
+    {
+      "id": "admin-01",
+      "name": "Dr. Catherine Vance",
+      "email": "admin@jade.edu",
+      "role": "admin",
+      "password": "admin123"
+    },
+    {
+      "id": "staff-lib",
+      "name": "Mr. Samuel Kago",
+      "email": "library@jade.edu",
+      "role": "staff",
+      "departmentId": "library",
+      "password": "library123"
+    },
+    {
+      "id": "staff-fin",
+      "name": "Ms. Sarah Jenkins",
+      "email": "finance@jade.edu",
+      "role": "staff",
+      "departmentId": "finance",
+      "password": "finance123"
+    },
+    {
+      "id": "staff-hos",
+      "name": "Mr. David Miller",
+      "email": "hostel@jade.edu",
+      "role": "staff",
+      "departmentId": "hostel",
+      "password": "hostel123"
+    },
+    {
+      "id": "staff-spo",
+      "name": "Coach Robert Okello",
+      "email": "sports@jade.edu",
+      "role": "staff",
+      "departmentId": "sports",
+      "password": "sports123"
+    },
+    {
+      "id": "staff-reg",
+      "name": "Prof. Arthur Pendelton",
+      "email": "registrar@jade.edu",
+      "role": "staff",
+      "departmentId": "registrar",
+      "password": "registrar123"
+    },
+    {
+      "id": "std-01",
+      "name": "Amina Njeri",
+      "email": "amina@jade.edu",
+      "role": "student",
+      "password": "Amina123!",
+      "studentDetails": {
+        "regNumber": "CS/001/25",
+        "course": "B.Sc. Computer Science",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 001"
+      }
+    },
+    {
+      "id": "std-02",
+      "name": "Brian Otieno",
+      "email": "brian@jade.edu",
+      "role": "student",
+      "password": "Brian123!",
+      "studentDetails": {
+        "regNumber": "CS/002/25",
+        "course": "B.Sc. Computer Science",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 002"
+      }
+    },
+    {
+      "id": "std-03",
+      "name": "Caroline Mugo",
+      "email": "caroline@jade.edu",
+      "role": "student",
+      "password": "Caroline123!",
+      "studentDetails": {
+        "regNumber": "CS/003/25",
+        "course": "B.Sc. Information Technology",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 003"
+      }
+    },
+    {
+      "id": "std-04",
+      "name": "Daniel Kiprotich",
+      "email": "daniel@jade.edu",
+      "role": "student",
+      "password": "Daniel123!",
+      "studentDetails": {
+        "regNumber": "CS/004/25",
+        "course": "B.Sc. Electrical Engineering",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 004"
+      }
+    },
+    {
+      "id": "std-05",
+      "name": "Esther Wanjiku",
+      "email": "esther@jade.edu",
+      "role": "student",
+      "password": "Esther123!",
+      "studentDetails": {
+        "regNumber": "CS/005/25",
+        "course": "B.Sc. Computer Science",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 005"
+      }
+    },
+    {
+      "id": "std-06",
+      "name": "Felix Mwangi",
+      "email": "felix@jade.edu",
+      "role": "student",
+      "password": "Felix123!",
+      "studentDetails": {
+        "regNumber": "CS/006/25",
+        "course": "Bachelor of Commerce",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 006"
+      }
+    },
+    {
+      "id": "std-07",
+      "name": "Grace Akinyi",
+      "email": "grace@jade.edu",
+      "role": "student",
+      "password": "Grace123!",
+      "studentDetails": {
+        "regNumber": "CS/007/25",
+        "course": "B.Sc. Information Technology",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 007"
+      }
+    },
+    {
+      "id": "std-08",
+      "name": "Henry Kamau",
+      "email": "henry@jade.edu",
+      "role": "student",
+      "password": "Henry123!",
+      "studentDetails": {
+        "regNumber": "CS/008/25",
+        "course": "Bachelor of Laws (LLB)",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 008"
+      }
+    },
+    {
+      "id": "std-09",
+      "name": "Irene Chebet",
+      "email": "irene@jade.edu",
+      "role": "student",
+      "password": "Irene123!",
+      "studentDetails": {
+        "regNumber": "CS/009/25",
+        "course": "B.Sc. Computer Science",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 009"
+      }
+    },
+    {
+      "id": "std-10",
+      "name": "Josephat Kiplagat",
+      "email": "josephat@jade.edu",
+      "role": "student",
+      "password": "Josephat123!",
+      "studentDetails": {
+        "regNumber": "CS/010/25",
+        "course": "Bachelor of Commerce",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 010"
+      }
+    },
+    {
+      "id": "std-11",
+      "name": "Kelvin Odhiambo",
+      "email": "kelvin@jade.edu",
+      "role": "student",
+      "password": "Kelvin123!",
+      "studentDetails": {
+        "regNumber": "CS/011/25",
+        "course": "B.Sc. Electrical Engineering",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 011"
+      }
+    },
+    {
+      "id": "std-12",
+      "name": "Linda Nyambura",
+      "email": "linda@jade.edu",
+      "role": "student",
+      "password": "Linda123!",
+      "studentDetails": {
+        "regNumber": "CS/012/25",
+        "course": "Bachelor of Medicine",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 012"
+      }
+    },
+    {
+      "id": "std-13",
+      "name": "Martin Ochieng",
+      "email": "martin@jade.edu",
+      "role": "student",
+      "password": "Martin123!",
+      "studentDetails": {
+        "regNumber": "CS/013/25",
+        "course": "B.Sc. Information Technology",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 013"
+      }
+    },
+    {
+      "id": "std-14",
+      "name": "Nancy Wairimu",
+      "email": "nancy@jade.edu",
+      "role": "student",
+      "password": "Nancy123!",
+      "studentDetails": {
+        "regNumber": "CS/014/25",
+        "course": "Bachelor of Laws (LLB)",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 014"
+      }
+    },
+    {
+      "id": "std-15",
+      "name": "Peter Mutua",
+      "email": "peter@jade.edu",
+      "role": "student",
+      "password": "Peter123!",
+      "studentDetails": {
+        "regNumber": "CS/015/25",
+        "course": "B.Sc. Computer Science",
+        "graduationYear": "2026",
+        "phoneNumber": "+254 700 111 015"
+      }
+    }
+  ],
+  "departments": [
+    {
+      "id": "library",
+      "name": "Library Department",
+      "description": "Verifies return of all borrowed books, journals, and pays off late return penalties.",
+      "requirements": [
+        "Return all borrowed library books",
+        "Clear any outstanding late-return fines"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Accounts",
+      "description": "Checks and reconciles tuition fees, exam fees, hostel charges, and other university dues.",
+      "requirements": [
+        "Clear all pending tuition and registration fees",
+        "Settle any outstanding department fines"
+      ]
+    },
+    {
+      "id": "hostel",
+      "name": "Hostel & Accommodation",
+      "description": "Inspects room conditions, unreturned linens or keys, and verifies room damage assessments.",
+      "requirements": [
+        "Hand in hostel room keys",
+        "Inspect and sign off room damage report",
+        "Settle accommodation charges"
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports & Games",
+      "description": "Validates that any issued sports equipment, kits, or university jerseys are returned.",
+      "requirements": [
+        "Return sports jerseys, equipment, or gear",
+        "Clear any sports-related penalties"
+      ]
+    },
+    {
+      "id": "registrar",
+      "name": "Academic Registrar",
+      "description": "Verifies academic status, graduation eligibility, and collects student ID cards.",
+      "requirements": [
+        "Surrender Student Identification Card",
+        "Confirm graduation checklist eligibility"
+      ]
+    }
+  ],
+  "clearances": [
+    {
+      "id": "clr-1-library",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-1-finance",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-1-hostel",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-1-sports",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "sports",
+      "status": "cleared",
+      "remarks": "Cleared by Sports & Games",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-1-registrar",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "registrar",
+      "status": "cleared",
+      "remarks": "Cleared by Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-2-library",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-2-finance",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-2-hostel",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-2-sports",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "sports",
+      "status": "cleared",
+      "remarks": "Cleared by Sports & Games",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-2-registrar",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "registrar",
+      "status": "cleared",
+      "remarks": "Cleared by Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-3-library",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-3-finance",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-3-hostel",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-3-sports",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "sports",
+      "status": "cleared",
+      "remarks": "Cleared by Sports & Games",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-3-registrar",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "registrar",
+      "status": "cleared",
+      "remarks": "Cleared by Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-4-library",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-4-finance",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-4-hostel",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-4-sports",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "sports",
+      "status": "cleared",
+      "remarks": "Cleared by Sports & Games",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-4-registrar",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "registrar",
+      "status": "cleared",
+      "remarks": "Cleared by Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-5-library",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-5-finance",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-5-hostel",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-5-sports",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "sports",
+      "status": "cleared",
+      "remarks": "Cleared by Sports & Games",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-5-registrar",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "registrar",
+      "status": "cleared",
+      "remarks": "Cleared by Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-6-library",
+      "studentId": "std-06",
+      "studentName": "Felix Mwangi",
+      "studentReg": "CS/006/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-6-finance",
+      "studentId": "std-06",
+      "studentName": "Felix Mwangi",
+      "studentReg": "CS/006/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-6-hostel",
+      "studentId": "std-06",
+      "studentName": "Felix Mwangi",
+      "studentReg": "CS/006/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-6-sports",
+      "studentId": "std-06",
+      "studentName": "Felix Mwangi",
+      "studentReg": "CS/006/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-6-registrar",
+      "studentId": "std-06",
+      "studentName": "Felix Mwangi",
+      "studentReg": "CS/006/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "registrar",
+      "status": "declined",
+      "remarks": "Needs follow-up for Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-7-library",
+      "studentId": "std-07",
+      "studentName": "Grace Akinyi",
+      "studentReg": "CS/007/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-7-finance",
+      "studentId": "std-07",
+      "studentName": "Grace Akinyi",
+      "studentReg": "CS/007/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-7-hostel",
+      "studentId": "std-07",
+      "studentName": "Grace Akinyi",
+      "studentReg": "CS/007/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-7-sports",
+      "studentId": "std-07",
+      "studentName": "Grace Akinyi",
+      "studentReg": "CS/007/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-7-registrar",
+      "studentId": "std-07",
+      "studentName": "Grace Akinyi",
+      "studentReg": "CS/007/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "registrar",
+      "status": "declined",
+      "remarks": "Needs follow-up for Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-8-library",
+      "studentId": "std-08",
+      "studentName": "Henry Kamau",
+      "studentReg": "CS/008/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-8-finance",
+      "studentId": "std-08",
+      "studentName": "Henry Kamau",
+      "studentReg": "CS/008/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-8-hostel",
+      "studentId": "std-08",
+      "studentName": "Henry Kamau",
+      "studentReg": "CS/008/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-8-sports",
+      "studentId": "std-08",
+      "studentName": "Henry Kamau",
+      "studentReg": "CS/008/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-8-registrar",
+      "studentId": "std-08",
+      "studentName": "Henry Kamau",
+      "studentReg": "CS/008/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "registrar",
+      "status": "declined",
+      "remarks": "Needs follow-up for Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.610Z"
+    },
+    {
+      "id": "clr-9-library",
+      "studentId": "std-09",
+      "studentName": "Irene Chebet",
+      "studentReg": "CS/009/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-9-finance",
+      "studentId": "std-09",
+      "studentName": "Irene Chebet",
+      "studentReg": "CS/009/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-9-hostel",
+      "studentId": "std-09",
+      "studentName": "Irene Chebet",
+      "studentReg": "CS/009/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-9-sports",
+      "studentId": "std-09",
+      "studentName": "Irene Chebet",
+      "studentReg": "CS/009/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-9-registrar",
+      "studentId": "std-09",
+      "studentName": "Irene Chebet",
+      "studentReg": "CS/009/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "registrar",
+      "status": "declined",
+      "remarks": "Needs follow-up for Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-10-library",
+      "studentId": "std-10",
+      "studentName": "Josephat Kiplagat",
+      "studentReg": "CS/010/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "library",
+      "status": "cleared",
+      "remarks": "Cleared by Library Department",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-10-finance",
+      "studentId": "std-10",
+      "studentName": "Josephat Kiplagat",
+      "studentReg": "CS/010/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "finance",
+      "status": "cleared",
+      "remarks": "Cleared by Finance & Accounts",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-10-hostel",
+      "studentId": "std-10",
+      "studentName": "Josephat Kiplagat",
+      "studentReg": "CS/010/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "hostel",
+      "status": "cleared",
+      "remarks": "Cleared by Hostel & Accommodation",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-10-sports",
+      "studentId": "std-10",
+      "studentName": "Josephat Kiplagat",
+      "studentReg": "CS/010/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-10-registrar",
+      "studentId": "std-10",
+      "studentName": "Josephat Kiplagat",
+      "studentReg": "CS/010/25",
+      "studentCourse": "Bachelor of Commerce",
+      "departmentId": "registrar",
+      "status": "declined",
+      "remarks": "Needs follow-up for Academic Registrar",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-11-library",
+      "studentId": "std-11",
+      "studentName": "Kelvin Odhiambo",
+      "studentReg": "CS/011/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "library",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-11-finance",
+      "studentId": "std-11",
+      "studentName": "Kelvin Odhiambo",
+      "studentReg": "CS/011/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "finance",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-11-hostel",
+      "studentId": "std-11",
+      "studentName": "Kelvin Odhiambo",
+      "studentReg": "CS/011/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "hostel",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-11-sports",
+      "studentId": "std-11",
+      "studentName": "Kelvin Odhiambo",
+      "studentReg": "CS/011/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-11-registrar",
+      "studentId": "std-11",
+      "studentName": "Kelvin Odhiambo",
+      "studentReg": "CS/011/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "departmentId": "registrar",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-12-library",
+      "studentId": "std-12",
+      "studentName": "Linda Nyambura",
+      "studentReg": "CS/012/25",
+      "studentCourse": "Bachelor of Medicine",
+      "departmentId": "library",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-12-finance",
+      "studentId": "std-12",
+      "studentName": "Linda Nyambura",
+      "studentReg": "CS/012/25",
+      "studentCourse": "Bachelor of Medicine",
+      "departmentId": "finance",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-12-hostel",
+      "studentId": "std-12",
+      "studentName": "Linda Nyambura",
+      "studentReg": "CS/012/25",
+      "studentCourse": "Bachelor of Medicine",
+      "departmentId": "hostel",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-12-sports",
+      "studentId": "std-12",
+      "studentName": "Linda Nyambura",
+      "studentReg": "CS/012/25",
+      "studentCourse": "Bachelor of Medicine",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-12-registrar",
+      "studentId": "std-12",
+      "studentName": "Linda Nyambura",
+      "studentReg": "CS/012/25",
+      "studentCourse": "Bachelor of Medicine",
+      "departmentId": "registrar",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-13-library",
+      "studentId": "std-13",
+      "studentName": "Martin Ochieng",
+      "studentReg": "CS/013/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "library",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-13-finance",
+      "studentId": "std-13",
+      "studentName": "Martin Ochieng",
+      "studentReg": "CS/013/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "finance",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-13-hostel",
+      "studentId": "std-13",
+      "studentName": "Martin Ochieng",
+      "studentReg": "CS/013/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "hostel",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-13-sports",
+      "studentId": "std-13",
+      "studentName": "Martin Ochieng",
+      "studentReg": "CS/013/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-13-registrar",
+      "studentId": "std-13",
+      "studentName": "Martin Ochieng",
+      "studentReg": "CS/013/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "departmentId": "registrar",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-14-library",
+      "studentId": "std-14",
+      "studentName": "Nancy Wairimu",
+      "studentReg": "CS/014/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "library",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-14-finance",
+      "studentId": "std-14",
+      "studentName": "Nancy Wairimu",
+      "studentReg": "CS/014/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "finance",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-14-hostel",
+      "studentId": "std-14",
+      "studentName": "Nancy Wairimu",
+      "studentReg": "CS/014/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "hostel",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-14-sports",
+      "studentId": "std-14",
+      "studentName": "Nancy Wairimu",
+      "studentReg": "CS/014/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-14-registrar",
+      "studentId": "std-14",
+      "studentName": "Nancy Wairimu",
+      "studentReg": "CS/014/25",
+      "studentCourse": "Bachelor of Laws (LLB)",
+      "departmentId": "registrar",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-15-library",
+      "studentId": "std-15",
+      "studentName": "Peter Mutua",
+      "studentReg": "CS/015/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "library",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-15-finance",
+      "studentId": "std-15",
+      "studentName": "Peter Mutua",
+      "studentReg": "CS/015/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "finance",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-15-hostel",
+      "studentId": "std-15",
+      "studentName": "Peter Mutua",
+      "studentReg": "CS/015/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "hostel",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-15-sports",
+      "studentId": "std-15",
+      "studentName": "Peter Mutua",
+      "studentReg": "CS/015/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "sports",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    },
+    {
+      "id": "clr-15-registrar",
+      "studentId": "std-15",
+      "studentName": "Peter Mutua",
+      "studentReg": "CS/015/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "departmentId": "registrar",
+      "status": "pending",
+      "remarks": "Awaiting review",
+      "updatedAt": "2026-07-13T09:39:34.611Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-01",
+      "studentId": "std-01",
+      "studentName": "Amina Njeri",
+      "studentReg": "CS/001/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "issueDate": "2026-07-13",
+      "hash": "JADE-01"
+    },
+    {
+      "id": "cert-02",
+      "studentId": "std-02",
+      "studentName": "Brian Otieno",
+      "studentReg": "CS/002/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "issueDate": "2026-07-13",
+      "hash": "JADE-02"
+    },
+    {
+      "id": "cert-03",
+      "studentId": "std-03",
+      "studentName": "Caroline Mugo",
+      "studentReg": "CS/003/25",
+      "studentCourse": "B.Sc. Information Technology",
+      "issueDate": "2026-07-13",
+      "hash": "JADE-03"
+    },
+    {
+      "id": "cert-04",
+      "studentId": "std-04",
+      "studentName": "Daniel Kiprotich",
+      "studentReg": "CS/004/25",
+      "studentCourse": "B.Sc. Electrical Engineering",
+      "issueDate": "2026-07-13",
+      "hash": "JADE-04"
+    },
+    {
+      "id": "cert-05",
+      "studentId": "std-05",
+      "studentName": "Esther Wanjiku",
+      "studentReg": "CS/005/25",
+      "studentCourse": "B.Sc. Computer Science",
+      "issueDate": "2026-07-13",
+      "hash": "JADE-05"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-demo-1",
+      "actorId": "admin-01",
+      "actorName": "Dr. Catherine Vance",
+      "actorRole": "admin",
+      "action": "Loaded 15 demo students and department workflows.",
+      "timestamp": "2026-07-13T09:39:34.611Z"
+    }
+  ]
+}

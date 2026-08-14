@@ -1,0 +1,53 @@
+@startuml
+left to right direction
+
+actor Student
+actor "Department Staff" as Staff
+actor Administrator
+
+rectangle "University Clearance Management System" {
+
+  usecase "Register Account" as UC1
+  usecase "Login" as UC2
+  usecase "View Profile" as UC3
+  usecase "Submit Clearance Request" as UC4
+  usecase "View Clearance Status" as UC5
+  usecase "View Department Remarks" as UC6
+  usecase "Download Clearance Certificate" as UC7
+
+  usecase "Review Clearance Requests" as UC8
+  usecase "Approve Clearance" as UC9
+  usecase "Reject Clearance" as UC10
+  usecase "Add Remarks" as UC11
+
+  usecase "Manage Users" as UC12
+  usecase "Manage Departments" as UC13
+  usecase "Generate Reports" as UC14
+  usecase "View Audit Logs" as UC15
+  usecase "Backup Database" as UC16
+  usecase "Restore Database" as UC17
+}
+
+Student --> UC1
+Student --> UC2
+Student --> UC3
+Student --> UC4
+Student --> UC5
+Student --> UC6
+Student --> UC7
+
+Staff --> UC2
+Staff --> UC8
+Staff --> UC9
+Staff --> UC10
+Staff --> UC11
+
+Administrator --> UC2
+Administrator --> UC12
+Administrator --> UC13
+Administrator --> UC14
+Administrator --> UC15
+Administrator --> UC16
+Administrator --> UC17
+
+@enduml

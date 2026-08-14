@@ -1,0 +1,6 @@
+{
+  "name": "Dervick Mukuria Portfolio",
+  "description": "Jade University Clearance Management System. A final year project containing Student, Departmental Staff, and Administrator portals with automated certificate generation and PDF download capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

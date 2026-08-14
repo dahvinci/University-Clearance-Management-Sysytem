@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Global scroll behavior and color transitions */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc; /* Cool slate default background */
+}
+
+/* High Density Theme Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+/* High Density Design Accent Classes */
+.hd-accent-top {
+  position: relative;
+}
+.hd-accent-top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #1e3a8a; /* Corporate deep blue accent */
+  z-index: 10;
+}
+.dark .hd-accent-top::before {
+  background: #3b82f6; /* Modern neon blue for dark mode */
+}
+
+/* Tighter grid borders */
+.hd-grid-border {
+  border-collapse: collapse;
+}
+
+/* Interactive print-mode styling to create standard 1-page PDF resumes cleanly */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  /* Hide all generic sections except the resume component */
+  #navbar,
+  #home,
+  #about,
+  #skills,
+  #experience,
+  #portfolio,
+  #contact,
+  #footer,
+  .print\:hidden {
+    display: none !important;
+  }
+  
+  #resume {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+}
+
